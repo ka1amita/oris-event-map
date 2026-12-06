@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oris-event-map-10488-event
+DTSTAMP:20261206T073109Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Zlatonedělní sprint 2026 - 27. ročník
+LOCATION:Rychnov nad Kněžnou\, Studánka
+DESCRIPTION:https://oris.ceskyorientak.cz/Zavod?id=10488
+URL:https://oris.ceskyorientak.cz/Zavod?id=10488
+END:VEVENT
+END:VCALENDAR

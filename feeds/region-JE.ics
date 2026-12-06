@@ -1,0 +1,203 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map entry deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ORIS JE entry deadlines
+X-WR-CALDESC:ORIS map · region JE entry deadline feed. Manage or unsubscri
+ be: https://www.matejkala.com/oris-event-map/#calendars
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oris-event-map-10413-entry-deadline-1-region-je
+DTSTAMP:20261206T073058Z
+DTSTART;TZID=Europe/Prague:20261215T235959
+SUMMARY:Entry deadline 1/1 · JE · OP · 8. BC adventní Vá-noční · Va
+ rnsdorf ZŠ Na náměstí EB
+DESCRIPTION:8. BC adventní Vá-noční\nVarnsdorf ZŠ Na náměstí EB\nEv
+ ent day: 2026-12-16\nEntry deadline 1 of 1 closes 2026-12-15 23:59:59\nhtt
+ ps://oris.ceskyorientak.cz/Zavod?id=10413\n\nORIS map · region JE entry d
+ eadline feed. Manage or unsubscribe: https://www.matejkala.com/oris-event-
+ map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10413
+LOCATION:Varnsdorf ZŠ Na náměstí EB
+GEO:50.911103961945;14.620410172252
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · JE · OP · 8. BC adventní Vá-noční 
+ · Varnsdorf ZŠ Na náměstí EB
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10035-entry-deadline-1-region-je
+DTSTAMP:20261206T073058Z
+DTSTART;TZID=Europe/Prague:20261218T235959
+SUMMARY:Entry deadline 1/1 · JE · OP · VáNoční přebor · Nové Měst
+ o v Krušných horách
+DESCRIPTION:VáNoční přebor\nNové Město v Krušných horách\nEvent da
+ y: 2026-12-20\nEntry deadline 1 of 1 closes 2026-12-18 23:59:59\nhttps://o
+ ris.ceskyorientak.cz/Zavod?id=10035\n\nORIS map · region JE entry deadlin
+ e feed. Manage or unsubscribe: https://www.matejkala.com/oris-event-map/#c
+ alendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10035
+LOCATION:Nové Město v Krušných horách
+GEO:50.7023561505;13.703942460669
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · JE · OP · VáNoční přebor · Nové M
+ ěsto v Krušných horách
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10390-entry-deadline-1-region-je
+DTSTAMP:20261206T073058Z
+DTSTART;TZID=Europe/Prague:20261221T235959
+SUMMARY:Entry deadline 1/1 · JE · OP · Trojboj na Terase · Severní Ter
+ asa - Sportovní areál u bývalé hotelu Máj
+DESCRIPTION:Trojboj na Terase\nSeverní Terasa - Sportovní areál u býval
+ é hotelu Máj\nEvent day: 2026-12-26\nEntry deadline 1 of 1 closes 2026-1
+ 2-21 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10390\n\nORIS map ·
+  region JE entry deadline feed. Manage or unsubscribe: https://www.matejka
+ la.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10390
+LOCATION:Severní Terasa - Sportovní areál u bývalé hotelu Máj
+GEO:50.675929366103;14.034690907951
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · JE · OP · Trojboj na Terase · Severní
+  Terasa - Sportovní areál u bývalé hotelu Máj
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10389-entry-deadline-1-region-je
+DTSTAMP:20261206T073058Z
+DTSTART;TZID=Europe/Prague:20261223T235959
+SUMMARY:Entry deadline 1/1 · JE · OP · 8. BC 26/27 VáNoční O-kelímky
+  · Svor
+DESCRIPTION:8. BC 26/27 VáNoční O-kelímky\nSvor\nEvent day: 2026-12-27\
+ nEntry deadline 1 of 1 closes 2026-12-23 23:59:59\nhttps://oris.ceskyorien
+ tak.cz/Zavod?id=10389\n\nORIS map · region JE entry deadline feed. Manage
+  or unsubscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10389
+LOCATION:Svor
+GEO:50.792152191088;14.598872094494
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · JE · OP · 8. BC 26/27 VáNoční O-kel
+ ímky · Svor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10407-entry-deadline-1-region-je
+DTSTAMP:20261206T073058Z
+DTSTART;TZID=Europe/Prague:20261220T235959
+SUMMARY:Entry deadline 1/2 · JE · OP · PováNoční neměřený trénink
+  · Lysá nad Labem
+DESCRIPTION:PováNoční neměřený trénink\nLysá nad Labem\nEvent day: 
+ 2026-12-27\nEntry deadline 1 of 2 closes 2026-12-20 23:59:59\nhttps://oris
+ .ceskyorientak.cz/Zavod?id=10407\n\nORIS map · region JE entry deadline f
+ eed. Manage or unsubscribe: https://www.matejkala.com/oris-event-map/#cale
+ ndars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10407
+LOCATION:Lysá nad Labem
+GEO:50.198468049518;14.830942153931
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/2 · JE · OP · PováNoční neměřený tré
+ nink · Lysá nad Labem
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10407-entry-deadline-2-region-je
+DTSTAMP:20261206T073058Z
+DTSTART;TZID=Europe/Prague:20261225T235959
+SUMMARY:Entry deadline 2/2 · JE · OP · PováNoční neměřený trénink
+  · Lysá nad Labem
+DESCRIPTION:PováNoční neměřený trénink\nLysá nad Labem\nEvent day: 
+ 2026-12-27\nEntry deadline 2 of 2 closes 2026-12-25 23:59:59\nhttps://oris
+ .ceskyorientak.cz/Zavod?id=10407\n\nORIS map · region JE entry deadline f
+ eed. Manage or unsubscribe: https://www.matejkala.com/oris-event-map/#cale
+ ndars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10407
+LOCATION:Lysá nad Labem
+GEO:50.198468049518;14.830942153931
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 2/2 · JE · OP · PováNoční neměřený tré
+ nink · Lysá nad Labem
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10492-entry-deadline-1-region-je
+DTSTAMP:20261206T073058Z
+DTSTART;TZID=Europe/Prague:20261227T235959
+SUMMARY:Entry deadline 1/1 · JE · OP · 13BC ROZBĚHAT VOPICI NA MÁCHÁ
+ ČI · Chatový tábor Karolinka\, Staré Splavy pod kopcem Borný
+DESCRIPTION:13BC ROZBĚHAT VOPICI NA MÁCHÁČI\nChatový tábor Karolinka\
+ , Staré Splavy pod kopcem Borný\nEvent day: 2027-01-02\nEntry deadline 1
+  of 1 closes 2026-12-27 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=1
+ 0492\n\nORIS map · region JE entry deadline feed. Manage or unsubscribe: 
+ https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10492
+LOCATION:Chatový tábor Karolinka\, Staré Splavy pod kopcem Borný
+GEO:50.584932866908;14.662150765204
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · JE · OP · 13BC ROZBĚHAT VOPICI NA MÁC
+ HÁČI · Chatový tábor Karolinka\, Staré Splavy pod kopcem Borný
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10391-entry-deadline-1-region-je
+DTSTAMP:20261206T073058Z
+DTSTART;TZID=Europe/Prague:20270203T235959
+SUMMARY:Entry deadline 1/1 · JE · OP · ZIMNÍ SKÁLY 14. BC · Louka za 
+ obcí Filipov
+DESCRIPTION:ZIMNÍ SKÁLY 14. BC\nLouka za obcí Filipov\nEvent day: 2027-0
+ 2-07\nEntry deadline 1 of 1 closes 2027-02-03 23:59:59\nhttps://oris.cesky
+ orientak.cz/Zavod?id=10391\n\nORIS map · region JE entry deadline feed. M
+ anage or unsubscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10391
+LOCATION:Louka za obcí Filipov
+GEO:50.81995382321;14.386423340431
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · JE · OP · ZIMNÍ SKÁLY 14. BC · Louka
+  za obcí Filipov
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,137 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map entry deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ORIS JM entry deadlines
+X-WR-CALDESC:ORIS map · region JM entry deadline feed. Manage or unsubscri
+ be: https://www.matejkala.com/oris-event-map/#calendars
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oris-event-map-9807-entry-deadline-1-region-jm
+DTSTAMP:20261206T073058Z
+DTSTART;TZID=Europe/Prague:20261210T235959
+SUMMARY:Entry deadline 1/1 · JM · OP · Běh na Býčí skálu - 64. roč
+ ník · Brno - Řečkovice\, Zamilovaný háj
+DESCRIPTION:Běh na Býčí skálu - 64. ročník\nBrno - Řečkovice\, Zam
+ ilovaný háj\nEvent day: 2026-12-12\nEntry deadline 1 of 1 closes 2026-12
+ -10 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=9807\n\nORIS map · r
+ egion JM entry deadline feed. Manage or unsubscribe: https://www.matejkala
+ .com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=9807
+LOCATION:Brno - Řečkovice\, Zamilovaný háj
+GEO:49.245046618544;16.591678261757
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · JM · OP · Běh na Býčí skálu - 64. 
+ ročník · Brno - Řečkovice\, Zamilovaný háj
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10305-entry-deadline-1-region-jm
+DTSTAMP:20261206T073058Z
+DTSTART;TZID=Europe/Prague:20270106T235959
+SUMMARY:Entry deadline 1/2 · JM · OP · 2. Sportega BZL: Kuří sprint ·
+  Kuřim\, ZŠ Tyršova
+DESCRIPTION:2. Sportega BZL: Kuří sprint\nKuřim\, ZŠ Tyršova\nEvent da
+ y: 2027-01-10\nEntry deadline 1 of 2 closes 2027-01-06 23:59:59\nhttps://o
+ ris.ceskyorientak.cz/Zavod?id=10305\n\nORIS map · region JM entry deadlin
+ e feed. Manage or unsubscribe: https://www.matejkala.com/oris-event-map/#c
+ alendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10305
+LOCATION:Kuřim\, ZŠ Tyršova
+GEO:49.297689023473;16.540034703157
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/2 · JM · OP · 2. Sportega BZL: Kuří sprin
+ t · Kuřim\, ZŠ Tyršova
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10305-entry-deadline-2-region-jm
+DTSTAMP:20261206T073058Z
+DTSTART;TZID=Europe/Prague:20270107T190000
+SUMMARY:Entry deadline 2/2 · JM · OP · 2. Sportega BZL: Kuří sprint ·
+  Kuřim\, ZŠ Tyršova
+DESCRIPTION:2. Sportega BZL: Kuří sprint\nKuřim\, ZŠ Tyršova\nEvent da
+ y: 2027-01-10\nEntry deadline 2 of 2 closes 2027-01-07 19:00:00\nhttps://o
+ ris.ceskyorientak.cz/Zavod?id=10305\n\nORIS map · region JM entry deadlin
+ e feed. Manage or unsubscribe: https://www.matejkala.com/oris-event-map/#c
+ alendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10305
+LOCATION:Kuřim\, ZŠ Tyršova
+GEO:49.297689023473;16.540034703157
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 2/2 · JM · OP · 2. Sportega BZL: Kuří sprin
+ t · Kuřim\, ZŠ Tyršova
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10306-entry-deadline-1-region-jm
+DTSTAMP:20261206T073058Z
+DTSTART;TZID=Europe/Prague:20270303T235959
+SUMMARY:Entry deadline 1/2 · JM · OP · Sportega BZL: BURE Cup · Brno - 
+ Bystrc
+DESCRIPTION:Sportega BZL: BURE Cup\nBrno - Bystrc\nEvent day: 2027-03-07\nE
+ ntry deadline 1 of 2 closes 2027-03-03 23:59:59\nhttps://oris.ceskyorienta
+ k.cz/Zavod?id=10306\n\nORIS map · region JM entry deadline feed. Manage o
+ r unsubscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10306
+LOCATION:Brno - Bystrc
+GEO:49.217926477626;16.515959637046
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/2 · JM · OP · Sportega BZL: BURE Cup · Brn
+ o - Bystrc
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10306-entry-deadline-2-region-jm
+DTSTAMP:20261206T073058Z
+DTSTART;TZID=Europe/Prague:20270304T235959
+SUMMARY:Entry deadline 2/2 · JM · OP · Sportega BZL: BURE Cup · Brno - 
+ Bystrc
+DESCRIPTION:Sportega BZL: BURE Cup\nBrno - Bystrc\nEvent day: 2027-03-07\nE
+ ntry deadline 2 of 2 closes 2027-03-04 23:59:59\nhttps://oris.ceskyorienta
+ k.cz/Zavod?id=10306\n\nORIS map · region JM entry deadline feed. Manage o
+ r unsubscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10306
+LOCATION:Brno - Bystrc
+GEO:49.217926477626;16.515959637046
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 2/2 · JM · OP · Sportega BZL: BURE Cup · Brn
+ o - Bystrc
+END:VALARM
+END:VEVENT
+END:VCALENDAR
