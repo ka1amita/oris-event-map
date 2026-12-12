@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map entry deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ORIS HA entry deadlines
+X-WR-CALDESC:ORIS map · region HA entry deadline feed. Manage or unsubscri
+ be: https://www.matejkala.com/oris-event-map/#calendars
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oris-event-map-10377-entry-deadline-1-region-ha
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20261220T235959
+SUMMARY:Entry deadline 1/1 · HA · OP · Vánoční pohár 2026 · Plumlov
+ \, kemp Žralok
+DESCRIPTION:Vánoční pohár 2026\nPlumlov\, kemp Žralok\nEvent day: 2026
+ -12-23\nEntry deadline 1 of 1 closes 2026-12-20 23:59:59\nhttps://oris.ces
+ kyorientak.cz/Zavod?id=10377\n\nORIS map · region HA entry deadline feed.
+  Manage or unsubscribe: https://www.matejkala.com/oris-event-map/#calendar
+ s
+URL:https://oris.ceskyorientak.cz/Zavod?id=10377
+LOCATION:Plumlov\, kemp Žralok
+GEO:49.46109;17.01278
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · HA · OP · Vánoční pohár 2026 · Plu
+ mlov\, kemp Žralok
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10487-entry-deadline-1-region-ha
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270111T235959
+SUMMARY:Entry deadline 1/1 · HA · NN · Školení trenérů 3. třídy ·
+  Šumperk - SVČ Vila Doris
+DESCRIPTION:Školení trenérů 3. třídy\nŠumperk - SVČ Vila Doris\nEve
+ nt day: 2027-01-22\nEntry deadline 1 of 1 closes 2027-01-11 23:59:59\nhttp
+ s://oris.ceskyorientak.cz/Zavod?id=10487\n\nORIS map · region HA entry de
+ adline feed. Manage or unsubscribe: https://www.matejkala.com/oris-event-m
+ ap/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10487
+LOCATION:Šumperk - SVČ Vila Doris
+GEO:49.963920411634;16.980916219375
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · HA · NN · Školení trenérů 3. tříd
+ y · Šumperk - SVČ Vila Doris
+END:VALARM
+END:VEVENT
+END:VCALENDAR

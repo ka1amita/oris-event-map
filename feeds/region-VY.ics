@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map entry deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ORIS VY entry deadlines
+X-WR-CALDESC:ORIS map · region VY entry deadline feed. Manage or unsubscri
+ be: https://www.matejkala.com/oris-event-map/#calendars
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oris-event-map-10493-entry-deadline-1-region-vy
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20261216T235959
+SUMMARY:Entry deadline 1/1 · VY · OP · Nominační závod Pha\, Stč\, J
+ Č\, PLK\, KV\, USK\, VY na ZODM 2027 · Boží Dar
+DESCRIPTION:Nominační závod Pha\, Stč\, JČ\, PLK\, KV\, USK\, VY na ZO
+ DM 2027\nBoží Dar\nEvent day: 2026-12-19\nEntry deadline 1 of 1 closes 2
+ 026-12-16 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10493\n\nORIS m
+ ap · region VY entry deadline feed. Manage or unsubscribe: https://www.ma
+ tejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10493
+LOCATION:Boží Dar
+GEO:50.409228634564;12.931444644928
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · VY · OP · Nominační závod Pha\, Stč
+ \, JČ\, PLK\, KV\, USK\, VY na ZODM 2027 · Boží Dar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10406-entry-deadline-1-region-vy
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20261218T235959
+SUMMARY:Entry deadline 1/2 · VY · OP · Vánoční kufrování · Chrast
+DESCRIPTION:Vánoční kufrování\nChrast\nEvent day: 2026-12-26\nEntry de
+ adline 1 of 2 closes 2026-12-18 23:59:59\nhttps://oris.ceskyorientak.cz/Za
+ vod?id=10406\n\nORIS map · region VY entry deadline feed. Manage or unsub
+ scribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10406
+LOCATION:Chrast
+GEO:49.900838764843;15.937256810883
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/2 · VY · OP · Vánoční kufrování · Chr
+ ast
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10406-entry-deadline-2-region-vy
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20261225T115959
+SUMMARY:Entry deadline 2/2 · VY · OP · Vánoční kufrování · Chrast
+DESCRIPTION:Vánoční kufrování\nChrast\nEvent day: 2026-12-26\nEntry de
+ adline 2 of 2 closes 2026-12-25 11:59:59\nhttps://oris.ceskyorientak.cz/Za
+ vod?id=10406\n\nORIS map · region VY entry deadline feed. Manage or unsub
+ scribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10406
+LOCATION:Chrast
+GEO:49.900838764843;15.937256810883
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 2/2 · VY · OP · Vánoční kufrování · Chr
+ ast
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10465-entry-deadline-1-region-vy
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20261221T122355
+SUMMARY:Entry deadline 1/1 · VY · OP · Třebíčské vánoční kufrová
+ ní · Třebíč\, Mládežnická 1096\, Sportovní areál Laguna
+DESCRIPTION:Třebíčské vánoční kufrování\nTřebíč\, Mládežnick
+ á 1096\, Sportovní areál Laguna\nEvent day: 2026-12-27\nEntry deadline 
+ 1 of 1 closes 2026-12-21 12:23:55\nhttps://oris.ceskyorientak.cz/Zavod?id=
+ 10465\n\nORIS map · region VY entry deadline feed. Manage or unsubscribe:
+  https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10465
+LOCATION:Třebíč\, Mládežnická 1096\, Sportovní areál Laguna
+GEO:49.22086;15.88711
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · VY · OP · Třebíčské vánoční kufr
+ ování · Třebíč\, Mládežnická 1096\, Sportovní areál Laguna
+END:VALARM
+END:VEVENT
+END:VCALENDAR

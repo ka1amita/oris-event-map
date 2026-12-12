@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map entry deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ORIS MO entry deadlines
+X-WR-CALDESC:ORIS map · region MO entry deadline feed. Manage or unsubscri
+ be: https://www.matejkala.com/oris-event-map/#calendars
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oris-event-map-10490-entry-deadline-1-region-mo
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270108T235959
+SUMMARY:Entry deadline 1/1 · MO · NN · Školení trenérů 3. třídy ·
+  ZŠ Svornosti\, náměstí Svornosti 2571/7\, 616 00 Brno - Žabovřesky
+DESCRIPTION:Školení trenérů 3. třídy\nZŠ Svornosti\, náměstí Svor
+ nosti 2571/7\, 616 00 Brno - Žabovřesky\nEvent day: 2027-01-15\nEntry de
+ adline 1 of 1 closes 2027-01-08 23:59:59\nhttps://oris.ceskyorientak.cz/Za
+ vod?id=10490\n\nORIS map · region MO entry deadline feed. Manage or unsub
+ scribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10490
+LOCATION:ZŠ Svornosti\, náměstí Svornosti 2571/7\, 616 00 Brno - Žabov
+ řesky
+GEO:49.214877946629;16.580354023413
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · MO · NN · Školení trenérů 3. tříd
+ y · ZŠ Svornosti\, náměstí Svornosti 2571/7\, 616 00 Brno - Žabovře
+ sky
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10558-entry-deadline-1-region-mo
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270108T235959
+SUMMARY:Entry deadline 1/1 · MO · OP · Workshop pro trenéry: Příprava
+  mapových tréninků v Purple penu a Open Orienteering Mapperu · Zábře
+ h
+DESCRIPTION:Workshop pro trenéry: Příprava mapových tréninků v Purple
+  penu a Open Orienteering Mapperu\nZábřeh\nEvent day: 2027-01-16\nEntry 
+ deadline 1 of 1 closes 2027-01-08 23:59:59\nhttps://oris.ceskyorientak.cz/
+ Zavod?id=10558\n\nORIS map · region MO entry deadline feed. Manage or uns
+ ubscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10558
+LOCATION:Zábřeh
+GEO:49.884003391273;16.868369446424
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · MO · OP · Workshop pro trenéry: Příp
+ rava mapových tréninků v Purple penu a Open Orienteering Mapperu · Zá
+ břeh
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10551-entry-deadline-1-region-mo
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270131T131028
+SUMMARY:Entry deadline 1/1 · MO · NN · Školení rozhodčích 3. třídy
+  · Brno
+DESCRIPTION:Školení rozhodčích 3. třídy\nBrno\nEvent day: 2027-02-06\
+ nEntry deadline 1 of 1 closes 2027-01-31 13:10:28\nhttps://oris.ceskyorien
+ tak.cz/Zavod?id=10551\n\nORIS map · region MO entry deadline feed. Manage
+  or unsubscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10551
+LOCATION:Brno
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · MO · NN · Školení rozhodčích 3. tř
+ ídy · Brno
+END:VALARM
+END:VEVENT
+END:VCALENDAR

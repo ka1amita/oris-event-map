@@ -1,0 +1,286 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map entry deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ORIS ČR entry deadlines
+X-WR-CALDESC:ORIS map · region ČR entry deadline feed. Manage or unsubscr
+ ibe: https://www.matejkala.com/oris-event-map/#calendars
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oris-event-map-10369-entry-deadline-1-region-cr
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270103T235959
+SUMMARY:Entry deadline 1/2 · ČR · NC · Mistrovství ČR ve sprintu · V
+ šesportovní areál Hraběnka - Jilemnice
+DESCRIPTION:Mistrovství ČR ve sprintu\nVšesportovní areál Hraběnka - 
+ Jilemnice\nEvent day: 2027-01-09\nEntry deadline 1 of 2 closes 2027-01-03 
+ 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10369\n\nORIS map · regi
+ on ČR entry deadline feed. Manage or unsubscribe: https://www.matejkala.c
+ om/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10369
+LOCATION:Všesportovní areál Hraběnka - Jilemnice
+GEO:50.60545;15.50058
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/2 · ČR · NC · Mistrovství ČR ve sprintu 
+ · Všesportovní areál Hraběnka - Jilemnice
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10369-entry-deadline-2-region-cr
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270106T235959
+SUMMARY:Entry deadline 2/2 · ČR · NC · Mistrovství ČR ve sprintu · V
+ šesportovní areál Hraběnka - Jilemnice
+DESCRIPTION:Mistrovství ČR ve sprintu\nVšesportovní areál Hraběnka - 
+ Jilemnice\nEvent day: 2027-01-09\nEntry deadline 2 of 2 closes 2027-01-06 
+ 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10369\n\nORIS map · regi
+ on ČR entry deadline feed. Manage or unsubscribe: https://www.matejkala.c
+ om/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10369
+LOCATION:Všesportovní areál Hraběnka - Jilemnice
+GEO:50.60545;15.50058
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 2/2 · ČR · NC · Mistrovství ČR ve sprintu 
+ · Všesportovní areál Hraběnka - Jilemnice
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10370-entry-deadline-1-region-cr
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270103T235959
+SUMMARY:Entry deadline 1/2 · ČR · NC · Mistrovství ČR na krátké tra
+ ti · Všesportovní areál Hraběnka - Jilemnice
+DESCRIPTION:Mistrovství ČR na krátké trati\nVšesportovní areál Hrab
+ ěnka - Jilemnice\nEvent day: 2027-01-10\nEntry deadline 1 of 2 closes 202
+ 7-01-03 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10370\n\nORIS map
+  · region ČR entry deadline feed. Manage or unsubscribe: https://www.mat
+ ejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10370
+LOCATION:Všesportovní areál Hraběnka - Jilemnice
+GEO:50.60545;15.50058
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/2 · ČR · NC · Mistrovství ČR na krátké
+  trati · Všesportovní areál Hraběnka - Jilemnice
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10370-entry-deadline-2-region-cr
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270106T235959
+SUMMARY:Entry deadline 2/2 · ČR · NC · Mistrovství ČR na krátké tra
+ ti · Všesportovní areál Hraběnka - Jilemnice
+DESCRIPTION:Mistrovství ČR na krátké trati\nVšesportovní areál Hrab
+ ěnka - Jilemnice\nEvent day: 2027-01-10\nEntry deadline 2 of 2 closes 202
+ 7-01-06 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10370\n\nORIS map
+  · region ČR entry deadline feed. Manage or unsubscribe: https://www.mat
+ ejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10370
+LOCATION:Všesportovní areál Hraběnka - Jilemnice
+GEO:50.60545;15.50058
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 2/2 · ČR · NC · Mistrovství ČR na krátké
+  trati · Všesportovní areál Hraběnka - Jilemnice
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10558-entry-deadline-1-region-cr
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270108T235959
+SUMMARY:Entry deadline 1/1 · ČR · OP · Workshop pro trenéry: Příprav
+ a mapových tréninků v Purple penu a Open Orienteering Mapperu · Zábř
+ eh
+DESCRIPTION:Workshop pro trenéry: Příprava mapových tréninků v Purple
+  penu a Open Orienteering Mapperu\nZábřeh\nEvent day: 2027-01-16\nEntry 
+ deadline 1 of 1 closes 2027-01-08 23:59:59\nhttps://oris.ceskyorientak.cz/
+ Zavod?id=10558\n\nORIS map · region ČR entry deadline feed. Manage or un
+ subscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10558
+LOCATION:Zábřeh
+GEO:49.884003391273;16.868369446424
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · ČR · OP · Workshop pro trenéry: Pří
+ prava mapových tréninků v Purple penu a Open Orienteering Mapperu · Z
+ ábřeh
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10551-entry-deadline-1-region-cr
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270131T131028
+SUMMARY:Entry deadline 1/1 · ČR · NN · Školení rozhodčích 3. tříd
+ y · Brno
+DESCRIPTION:Školení rozhodčích 3. třídy\nBrno\nEvent day: 2027-02-06\
+ nEntry deadline 1 of 1 closes 2027-01-31 13:10:28\nhttps://oris.ceskyorien
+ tak.cz/Zavod?id=10551\n\nORIS map · region ČR entry deadline feed. Manag
+ e or unsubscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10551
+LOCATION:Brno
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · ČR · NN · Školení rozhodčích 3. t
+ řídy · Brno
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10459-entry-deadline-1-region-cr
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270209T235959
+SUMMARY:Entry deadline 1/1 · ČR · NN · Online seminář rozhodčích 1.
+  třídy · online
+DESCRIPTION:Online seminář rozhodčích 1. třídy\nonline\nEvent day: 20
+ 27-02-11\nEntry deadline 1 of 1 closes 2027-02-09 23:59:59\nhttps://oris.c
+ eskyorientak.cz/Zavod?id=10459\n\nORIS map · region ČR entry deadline fe
+ ed. Manage or unsubscribe: https://www.matejkala.com/oris-event-map/#calen
+ dars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10459
+LOCATION:online
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · ČR · NN · Online seminář rozhodčíc
+ h 1. třídy · online
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10460-entry-deadline-1-region-cr
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270215T235959
+SUMMARY:Entry deadline 1/1 · ČR · NN · Online seminář rozhodčích 1.
+  třídy · online
+DESCRIPTION:Online seminář rozhodčích 1. třídy\nonline\nEvent day: 20
+ 27-02-17\nEntry deadline 1 of 1 closes 2027-02-15 23:59:59\nhttps://oris.c
+ eskyorientak.cz/Zavod?id=10460\n\nORIS map · region ČR entry deadline fe
+ ed. Manage or unsubscribe: https://www.matejkala.com/oris-event-map/#calen
+ dars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10460
+LOCATION:online
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · ČR · NN · Online seminář rozhodčíc
+ h 1. třídy · online
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10461-entry-deadline-1-region-cr
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270221T235959
+SUMMARY:Entry deadline 1/1 · ČR · NN · Online seminář rozhodčích 1.
+  třídy · online
+DESCRIPTION:Online seminář rozhodčích 1. třídy\nonline\nEvent day: 20
+ 27-02-23\nEntry deadline 1 of 1 closes 2027-02-21 23:59:59\nhttps://oris.c
+ eskyorientak.cz/Zavod?id=10461\n\nORIS map · region ČR entry deadline fe
+ ed. Manage or unsubscribe: https://www.matejkala.com/oris-event-map/#calen
+ dars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10461
+LOCATION:online
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · ČR · NN · Online seminář rozhodčíc
+ h 1. třídy · online
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10424-entry-deadline-1-region-cr
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270307T235959
+SUMMARY:Entry deadline 1/2 · ČR · OP · GAPP Czech O-Tour 2027 - Louče
+ ň · Loučeň\, GPS: 50.2869594N\, 15.0245719E
+DESCRIPTION:GAPP Czech O-Tour 2027 - Loučeň\nLoučeň\, GPS: 50.2869594N\
+ , 15.0245719E\nEvent day: 2027-03-21\nEntry deadline 1 of 2 closes 2027-03
+ -07 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10424\n\nORIS map · 
+ region ČR entry deadline feed. Manage or unsubscribe: https://www.matejka
+ la.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10424
+LOCATION:Loučeň\, GPS: 50.2869594N\, 15.0245719E
+GEO:50.286919457607;15.02441526326
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/2 · ČR · OP · GAPP Czech O-Tour 2027 - Lou
+ čeň · Loučeň\, GPS: 50.2869594N\, 15.0245719E
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10424-entry-deadline-2-region-cr
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270310T235959
+SUMMARY:Entry deadline 2/2 · ČR · OP · GAPP Czech O-Tour 2027 - Louče
+ ň · Loučeň\, GPS: 50.2869594N\, 15.0245719E
+DESCRIPTION:GAPP Czech O-Tour 2027 - Loučeň\nLoučeň\, GPS: 50.2869594N\
+ , 15.0245719E\nEvent day: 2027-03-21\nEntry deadline 2 of 2 closes 2027-03
+ -10 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10424\n\nORIS map · 
+ region ČR entry deadline feed. Manage or unsubscribe: https://www.matejka
+ la.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10424
+LOCATION:Loučeň\, GPS: 50.2869594N\, 15.0245719E
+GEO:50.286919457607;15.02441526326
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 2/2 · ČR · OP · GAPP Czech O-Tour 2027 - Lou
+ čeň · Loučeň\, GPS: 50.2869594N\, 15.0245719E
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10434-entry-deadline-1-region-cr
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270301T235959
+SUMMARY:Entry deadline 1/1 · ČR · OP · GAPP Czech O-Tour 2027 - seriál
+DESCRIPTION:GAPP Czech O-Tour 2027 - seriál\nEvent day: 2027-03-21\nEntry 
+ deadline 1 of 1 closes 2027-03-01 23:59:59\nhttps://oris.ceskyorientak.cz/
+ Zavod?id=10434\n\nORIS map · region ČR entry deadline feed. Manage or un
+ subscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10434
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · ČR · OP · GAPP Czech O-Tour 2027 - ser
+ iál
+END:VALARM
+END:VEVENT
+END:VCALENDAR

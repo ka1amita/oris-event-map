@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oris-event-map-10490-event
+DTSTAMP:20261212T093333Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Školení trenérů 3. třídy
+LOCATION:ZŠ Svornosti\, náměstí Svornosti 2571/7\, 616 00 Brno - Žabov
+ řesky
+GEO:49.214877946629;16.580354023413
+DESCRIPTION:https://oris.ceskyorientak.cz/Zavod?id=10490
+URL:https://oris.ceskyorientak.cz/Zavod?id=10490
+END:VEVENT
+END:VCALENDAR

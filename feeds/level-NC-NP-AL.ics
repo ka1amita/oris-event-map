@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map entry deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ORIS NC-NP-AL entry deadlines
+X-WR-CALDESC:ORIS map · level NC-NP-AL entry deadline feed. Manage or unsu
+ bscribe: https://www.matejkala.com/oris-event-map/#calendars
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oris-event-map-10369-entry-deadline-1-level-nc-np-al
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270103T235959
+SUMMARY:Entry deadline 1/2 · NC-NP-AL · NC · Mistrovství ČR ve sprintu
+  · Všesportovní areál Hraběnka - Jilemnice
+DESCRIPTION:Mistrovství ČR ve sprintu\nVšesportovní areál Hraběnka - 
+ Jilemnice\nEvent day: 2027-01-09\nEntry deadline 1 of 2 closes 2027-01-03 
+ 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10369\n\nORIS map · leve
+ l NC-NP-AL entry deadline feed. Manage or unsubscribe: https://www.matejka
+ la.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10369
+LOCATION:Všesportovní areál Hraběnka - Jilemnice
+GEO:50.60545;15.50058
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/2 · NC-NP-AL · NC · Mistrovství ČR ve spr
+ intu · Všesportovní areál Hraběnka - Jilemnice
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10369-entry-deadline-2-level-nc-np-al
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270106T235959
+SUMMARY:Entry deadline 2/2 · NC-NP-AL · NC · Mistrovství ČR ve sprintu
+  · Všesportovní areál Hraběnka - Jilemnice
+DESCRIPTION:Mistrovství ČR ve sprintu\nVšesportovní areál Hraběnka - 
+ Jilemnice\nEvent day: 2027-01-09\nEntry deadline 2 of 2 closes 2027-01-06 
+ 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10369\n\nORIS map · leve
+ l NC-NP-AL entry deadline feed. Manage or unsubscribe: https://www.matejka
+ la.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10369
+LOCATION:Všesportovní areál Hraběnka - Jilemnice
+GEO:50.60545;15.50058
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 2/2 · NC-NP-AL · NC · Mistrovství ČR ve spr
+ intu · Všesportovní areál Hraběnka - Jilemnice
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10370-entry-deadline-1-level-nc-np-al
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270103T235959
+SUMMARY:Entry deadline 1/2 · NC-NP-AL · NC · Mistrovství ČR na krátk
+ é trati · Všesportovní areál Hraběnka - Jilemnice
+DESCRIPTION:Mistrovství ČR na krátké trati\nVšesportovní areál Hrab
+ ěnka - Jilemnice\nEvent day: 2027-01-10\nEntry deadline 1 of 2 closes 202
+ 7-01-03 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10370\n\nORIS map
+  · level NC-NP-AL entry deadline feed. Manage or unsubscribe: https://www
+ .matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10370
+LOCATION:Všesportovní areál Hraběnka - Jilemnice
+GEO:50.60545;15.50058
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/2 · NC-NP-AL · NC · Mistrovství ČR na kr
+ átké trati · Všesportovní areál Hraběnka - Jilemnice
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10370-entry-deadline-2-level-nc-np-al
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270106T235959
+SUMMARY:Entry deadline 2/2 · NC-NP-AL · NC · Mistrovství ČR na krátk
+ é trati · Všesportovní areál Hraběnka - Jilemnice
+DESCRIPTION:Mistrovství ČR na krátké trati\nVšesportovní areál Hrab
+ ěnka - Jilemnice\nEvent day: 2027-01-10\nEntry deadline 2 of 2 closes 202
+ 7-01-06 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10370\n\nORIS map
+  · level NC-NP-AL entry deadline feed. Manage or unsubscribe: https://www
+ .matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10370
+LOCATION:Všesportovní areál Hraběnka - Jilemnice
+GEO:50.60545;15.50058
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 2/2 · NC-NP-AL · NC · Mistrovství ČR na kr
+ átké trati · Všesportovní areál Hraběnka - Jilemnice
+END:VALARM
+END:VEVENT
+END:VCALENDAR

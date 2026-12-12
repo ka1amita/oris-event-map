@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oris-event-map-10550-event
+DTSTAMP:20261212T093333Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Okresní kolo Přeboru škol v OB - okres Havlíčkův Brod
+DESCRIPTION:https://oris.ceskyorientak.cz/Zavod?id=10550
+URL:https://oris.ceskyorientak.cz/Zavod?id=10550
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oris-event-map-10559-event
+DTSTAMP:20261212T093333Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Závod Zimní ligy 2026/2027 - aneb Ptení na mapě opravdu je :-)
+LOCATION:Ptení - budova Základní školy
+GEO:49.51076;16.95793
+DESCRIPTION:https://oris.ceskyorientak.cz/Zavod?id=10559
+URL:https://oris.ceskyorientak.cz/Zavod?id=10559
+END:VEVENT
+END:VCALENDAR

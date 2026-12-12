@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oris-event-map-9716-event
+DTSTAMP:20261212T093333Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Grant Thornton Mistrovství a Veteraniáda ČR na dlouhé trati (kv
+ alifikace)
+GEO:49.335581943731;17.785234451294
+DESCRIPTION:https://oris.ceskyorientak.cz/Zavod?id=9716
+URL:https://oris.ceskyorientak.cz/Zavod?id=9716
+END:VEVENT
+END:VCALENDAR

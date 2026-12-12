@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oris-event-map-10502-event
+DTSTAMP:20261212T093333Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Mistrovství oblasti na střední trati
+DESCRIPTION:https://oris.ceskyorientak.cz/Zavod?id=10502
+URL:https://oris.ceskyorientak.cz/Zavod?id=10502
+END:VEVENT
+END:VCALENDAR

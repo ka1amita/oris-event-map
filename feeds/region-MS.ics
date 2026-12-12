@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map entry deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ORIS MS entry deadlines
+X-WR-CALDESC:ORIS map · region MS entry deadline feed. Manage or unsubscri
+ be: https://www.matejkala.com/oris-event-map/#calendars
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oris-event-map-10410-entry-deadline-1-region-ms
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270103T235959
+SUMMARY:Entry deadline 1/1 · MS · OP · 3. Zkouška sirén · Havířov
+DESCRIPTION:3. Zkouška sirén\nHavířov\nEvent day: 2027-01-06\nEntry dea
+ dline 1 of 1 closes 2027-01-03 23:59:59\nhttps://oris.ceskyorientak.cz/Zav
+ od?id=10410\n\nORIS map · region MS entry deadline feed. Manage or unsubs
+ cribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10410
+LOCATION:Havířov
+GEO:49.775652305116;18.461236953735
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · MS · OP · 3. Zkouška sirén · Havíř
+ ov
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10366-entry-deadline-1-region-ms
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270113T235959
+SUMMARY:Entry deadline 1/1 · MS · OP · 5. Slezská zimní liga · Haví
+ řov
+DESCRIPTION:5. Slezská zimní liga\nHavířov\nEvent day: 2027-01-16\nEntr
+ y deadline 1 of 1 closes 2027-01-13 23:59:59\nhttps://oris.ceskyorientak.c
+ z/Zavod?id=10366\n\nORIS map · region MS entry deadline feed. Manage or u
+ nsubscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10366
+LOCATION:Havířov
+GEO:49.781672790107;18.421803116798
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · MS · OP · 5. Slezská zimní liga · Ha
+ vířov
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10553-entry-deadline-1-region-ms
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270201T235959
+SUMMARY:Entry deadline 1/1 · MS · OP · 8. Slezská zimní liga · Rybnik
+DESCRIPTION:8. Slezská zimní liga\nRybnik\nEvent day: 2027-02-07\nEntry d
+ eadline 1 of 1 closes 2027-02-01 23:59:59\nhttps://oris.ceskyorientak.cz/Z
+ avod?id=10553\n\nORIS map · region MS entry deadline feed. Manage or unsu
+ bscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10553
+LOCATION:Rybnik
+GEO:50.083334194376;18.462175726891
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · MS · OP · 8. Slezská zimní liga · Ry
+ bnik
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10331-entry-deadline-1-region-ms
+DTSTAMP:20261212T093320Z
+DTSTART;TZID=Europe/Prague:20270131T235959
+SUMMARY:Entry deadline 1/1 · MS · OP · VELIKONOČNÍ SOUSTŘEDĚNÍ  202
+ 7 VE SVRATCE - MOV\, HAV\, SFM\,TRI · SVRATKA
+DESCRIPTION:VELIKONOČNÍ SOUSTŘEDĚNÍ  2027 VE SVRATCE - MOV\, HAV\, SFM
+ \,TRI\nSVRATKA\nEvent day: 2027-03-25\nEntry deadline 1 of 1 closes 2027-0
+ 1-31 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10331\n\nORIS map ·
+  region MS entry deadline feed. Manage or unsubscribe: https://www.matejka
+ la.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10331
+LOCATION:SVRATKA
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · MS · OP · VELIKONOČNÍ SOUSTŘEDĚNÍ 
+  2027 VE SVRATCE - MOV\, HAV\, SFM\,TRI · SVRATKA
+END:VALARM
+END:VEVENT
+END:VCALENDAR
