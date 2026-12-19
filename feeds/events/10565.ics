@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oris-event-map-10565-event
+DTSTAMP:20261219T170430Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Silvestrovské kufrování na hradě Šternberk
+LOCATION:Šternberk\, zahrada hradu a centrum města
+GEO:49.733245254618;17.302458286285
+DESCRIPTION:https://oris.ceskyorientak.cz/Zavod?id=10565
+URL:https://oris.ceskyorientak.cz/Zavod?id=10565
+END:VEVENT
+END:VCALENDAR

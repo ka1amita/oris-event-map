@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map entry deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ORIS HA entry deadlines
+X-WR-CALDESC:ORIS map · region HA entry deadline feed. Manage or unsubscri
+ be: https://www.matejkala.com/oris-event-map/#calendars
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oris-event-map-10377-entry-deadline-1-region-ha
+DTSTAMP:20261219T170414Z
+DTSTART;TZID=Europe/Prague:20261220T235959
+SUMMARY:Entry deadline 1/1 · HA · OP · Vánoční pohár 2026 · Plumlov
+ \, kemp Žralok
+DESCRIPTION:Vánoční pohár 2026\nPlumlov\, kemp Žralok\nEvent day: 2026
+ -12-23\nEntry deadline 1 of 1 closes 2026-12-20 23:59:59\nhttps://oris.ces
+ kyorientak.cz/Zavod?id=10377\n\nORIS map · region HA entry deadline feed.
+  Manage or unsubscribe: https://www.matejkala.com/oris-event-map/#calendar
+ s
+URL:https://oris.ceskyorientak.cz/Zavod?id=10377
+LOCATION:Plumlov\, kemp Žralok
+GEO:49.46109;17.01278
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · HA · OP · Vánoční pohár 2026 · Plu
+ mlov\, kemp Žralok
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10565-entry-deadline-1-region-ha
+DTSTAMP:20261219T170414Z
+DTSTART;TZID=Europe/Prague:20261229T235959
+SUMMARY:Entry deadline 1/1 · HA · OP · Silvestrovské kufrování na hra
+ dě Šternberk · Šternberk\, zahrada hradu a centrum města
+DESCRIPTION:Silvestrovské kufrování na hradě Šternberk\nŠternberk\, z
+ ahrada hradu a centrum města\nEvent day: 2026-12-31\nEntry deadline 1 of 
+ 1 closes 2026-12-29 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10565
+ \n\nORIS map · region HA entry deadline feed. Manage or unsubscribe: http
+ s://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10565
+LOCATION:Šternberk\, zahrada hradu a centrum města
+GEO:49.733245254618;17.302458286285
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · HA · OP · Silvestrovské kufrování na
+  hradě Šternberk · Šternberk\, zahrada hradu a centrum města
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10487-entry-deadline-1-region-ha
+DTSTAMP:20261219T170414Z
+DTSTART;TZID=Europe/Prague:20270111T235959
+SUMMARY:Entry deadline 1/1 · HA · NN · Školení trenérů 3. třídy ·
+  Šumperk - SVČ Doris Šumperk
+DESCRIPTION:Školení trenérů 3. třídy\nŠumperk - SVČ Doris Šumperk\
+ nEvent day: 2027-01-22\nEntry deadline 1 of 1 closes 2027-01-11 23:59:59\n
+ https://oris.ceskyorientak.cz/Zavod?id=10487\n\nORIS map · region HA entr
+ y deadline feed. Manage or unsubscribe: https://www.matejkala.com/oris-eve
+ nt-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10487
+LOCATION:Šumperk - SVČ Doris Šumperk
+GEO:49.963920411634;16.980916219375
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · HA · NN · Školení trenérů 3. tříd
+ y · Šumperk - SVČ Doris Šumperk
+END:VALARM
+END:VEVENT
+END:VCALENDAR

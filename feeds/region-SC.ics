@@ -1,0 +1,180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map entry deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ORIS SČ entry deadlines
+X-WR-CALDESC:ORIS map · region SČ entry deadline feed. Manage or unsubscr
+ ibe: https://www.matejkala.com/oris-event-map/#calendars
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oris-event-map-10466-entry-deadline-1-region-sc
+DTSTAMP:20261219T170414Z
+DTSTART;TZID=Europe/Prague:20261224T235959
+SUMMARY:Entry deadline 1/1 · SČ · OP · Novoroční OB · Červený Mlý
+ n
+DESCRIPTION:Novoroční OB\nČervený Mlýn\nEvent day: 2027-01-02\nEntry d
+ eadline 1 of 1 closes 2026-12-24 23:59:59\nhttps://oris.ceskyorientak.cz/Z
+ avod?id=10466\n\nORIS map · region SČ entry deadline feed. Manage or uns
+ ubscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10466
+LOCATION:Červený Mlýn
+GEO:50.12837;13.72991
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · SČ · OP · Novoroční OB · Červený 
+ Mlýn
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-9669-entry-deadline-1-region-sc
+DTSTAMP:20261219T170414Z
+DTSTART;TZID=Europe/Prague:20270110T235959
+SUMMARY:Entry deadline 1/2 · SČ · OP · Opět na Kozla X^2 · Velké Pop
+ ovice\, restaurace Kozlovka
+DESCRIPTION:Opět na Kozla X^2\nVelké Popovice\, restaurace Kozlovka\nEven
+ t day: 2027-01-16\nEntry deadline 1 of 2 closes 2027-01-10 23:59:59\nhttps
+ ://oris.ceskyorientak.cz/Zavod?id=9669\n\nORIS map · region SČ entry dea
+ dline feed. Manage or unsubscribe: https://www.matejkala.com/oris-event-ma
+ p/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=9669
+LOCATION:Velké Popovice\, restaurace Kozlovka
+GEO:49.921270739672;14.644167423357
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/2 · SČ · OP · Opět na Kozla X^2 · Velké
+  Popovice\, restaurace Kozlovka
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-9669-entry-deadline-2-region-sc
+DTSTAMP:20261219T170414Z
+DTSTART;TZID=Europe/Prague:20270113T235959
+SUMMARY:Entry deadline 2/2 · SČ · OP · Opět na Kozla X^2 · Velké Pop
+ ovice\, restaurace Kozlovka
+DESCRIPTION:Opět na Kozla X^2\nVelké Popovice\, restaurace Kozlovka\nEven
+ t day: 2027-01-16\nEntry deadline 2 of 2 closes 2027-01-13 23:59:59\nhttps
+ ://oris.ceskyorientak.cz/Zavod?id=9669\n\nORIS map · region SČ entry dea
+ dline feed. Manage or unsubscribe: https://www.matejkala.com/oris-event-ma
+ p/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=9669
+LOCATION:Velké Popovice\, restaurace Kozlovka
+GEO:49.921270739672;14.644167423357
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 2/2 · SČ · OP · Opět na Kozla X^2 · Velké
+  Popovice\, restaurace Kozlovka
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10552-entry-deadline-1-region-sc
+DTSTAMP:20261219T170414Z
+DTSTART;TZID=Europe/Prague:20270131T123957
+SUMMARY:Entry deadline 1/1 · SČ · NN · Školení trenérů 3. třídy 
+ · Praha - Strahov
+DESCRIPTION:Školení trenérů 3. třídy\nPraha - Strahov\nEvent day: 202
+ 7-02-05\nEntry deadline 1 of 1 closes 2027-01-31 12:39:57\nhttps://oris.ce
+ skyorientak.cz/Zavod?id=10552\n\nORIS map · region SČ entry deadline fee
+ d. Manage or unsubscribe: https://www.matejkala.com/oris-event-map/#calend
+ ars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10552
+LOCATION:Praha - Strahov
+GEO:50.080442658429;14.385792042983
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · SČ · NN · Školení trenérů 3. tří
+ dy · Praha - Strahov
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10489-entry-deadline-1-region-sc
+DTSTAMP:20261219T170414Z
+DTSTART;TZID=Europe/Prague:20270207T235959
+SUMMARY:Entry deadline 1/2 · SČ · OP · Trénink na Jasoně Drsoně · B
+ osyně
+DESCRIPTION:Trénink na Jasoně Drsoně\nBosyně\nEvent day: 2027-02-13\nEn
+ try deadline 1 of 2 closes 2027-02-07 23:59:59\nhttps://oris.ceskyorientak
+ .cz/Zavod?id=10489\n\nORIS map · region SČ entry deadline feed. Manage o
+ r unsubscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10489
+LOCATION:Bosyně
+GEO:50.414178715753;14.551006222693
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/2 · SČ · OP · Trénink na Jasoně Drsoně 
+ · Bosyně
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10489-entry-deadline-2-region-sc
+DTSTAMP:20261219T170414Z
+DTSTART;TZID=Europe/Prague:20270211T235959
+SUMMARY:Entry deadline 2/2 · SČ · OP · Trénink na Jasoně Drsoně · B
+ osyně
+DESCRIPTION:Trénink na Jasoně Drsoně\nBosyně\nEvent day: 2027-02-13\nEn
+ try deadline 2 of 2 closes 2027-02-11 23:59:59\nhttps://oris.ceskyorientak
+ .cz/Zavod?id=10489\n\nORIS map · region SČ entry deadline feed. Manage o
+ r unsubscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10489
+LOCATION:Bosyně
+GEO:50.414178715753;14.551006222693
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 2/2 · SČ · OP · Trénink na Jasoně Drsoně 
+ · Bosyně
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10568-entry-deadline-1-region-sc
+DTSTAMP:20261219T170414Z
+DTSTART;TZID=Europe/Prague:20270224T235959
+SUMMARY:Entry deadline 1/1 · SČ · OP · Starka Indoor Open (Dobříš) 
+ · 1. ZŠ Dobříš\, nám. Komenského 35\, 263 01 Dobříš
+DESCRIPTION:Starka Indoor Open (Dobříš)\n1. ZŠ Dobříš\, nám. Komens
+ kého 35\, 263 01 Dobříš\nEvent day: 2027-02-27\nEntry deadline 1 of 1 
+ closes 2027-02-24 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10568\n
+ \nORIS map · region SČ entry deadline feed. Manage or unsubscribe: https
+ ://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10568
+LOCATION:1. ZŠ Dobříš\, nám. Komenského 35\, 263 01 Dobříš
+GEO:49.78027;14.17198
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · SČ · OP · Starka Indoor Open (Dobří
+ š) · 1. ZŠ Dobříš\, nám. Komenského 35\, 263 01 Dobříš
+END:VALARM
+END:VEVENT
+END:VCALENDAR
