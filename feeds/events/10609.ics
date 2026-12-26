@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oris-event-map-10609-event
+DTSTAMP:20261226T055230Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Krajské kolo přeboru škol v orientačním běhu – Karlovarský
+  kraj
+LOCATION:Mariánské Lázně
+DESCRIPTION:https://oris.ceskyorientak.cz/Zavod?id=10609
+URL:https://oris.ceskyorientak.cz/Zavod?id=10609
+END:VEVENT
+END:VCALENDAR

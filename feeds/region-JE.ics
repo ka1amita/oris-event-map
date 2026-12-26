@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map entry deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ORIS JE entry deadlines
+X-WR-CALDESC:ORIS map · region JE entry deadline feed. Manage or unsubscri
+ be: https://www.matejkala.com/oris-event-map/#calendars
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oris-event-map-10259-entry-deadline-1-region-je
+DTSTAMP:20261226T055215Z
+DTSTART;TZID=Europe/Prague:20261228T100000
+SUMMARY:Entry deadline 1/1 · JE · OP · Silvestrovské bloudění pod Lov
+ ošem · Opárno\, okr. Litoměřice - Piknikový přístřešek
+DESCRIPTION:Silvestrovské bloudění pod Lovošem\nOpárno\, okr. Litomě
+ řice - Piknikový přístřešek\nEvent day: 2026-12-31\nEntry deadline 1
+  of 1 closes 2026-12-28 10:00:00\nhttps://oris.ceskyorientak.cz/Zavod?id=1
+ 0259\n\nORIS map · region JE entry deadline feed. Manage or unsubscribe: 
+ https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10259
+LOCATION:Opárno\, okr. Litoměřice - Piknikový přístřešek
+GEO:50.534134906691;14.015336287709
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · JE · OP · Silvestrovské bloudění pod
+  Lovošem · Opárno\, okr. Litoměřice - Piknikový přístřešek
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10492-entry-deadline-1-region-je
+DTSTAMP:20261226T055215Z
+DTSTART;TZID=Europe/Prague:20261227T235959
+SUMMARY:Entry deadline 1/1 · JE · OP · 13BC ROZBĚHAT VOPICI NA MÁCHÁ
+ ČI · Chatový tábor Karolinka\, Staré Splavy pod kopcem Borný
+DESCRIPTION:13BC ROZBĚHAT VOPICI NA MÁCHÁČI\nChatový tábor Karolinka\
+ , Staré Splavy pod kopcem Borný\nEvent day: 2027-01-02\nEntry deadline 1
+  of 1 closes 2026-12-27 23:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=1
+ 0492\n\nORIS map · region JE entry deadline feed. Manage or unsubscribe: 
+ https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10492
+LOCATION:Chatový tábor Karolinka\, Staré Splavy pod kopcem Borný
+GEO:50.584932866908;14.662150765204
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · JE · OP · 13BC ROZBĚHAT VOPICI NA MÁC
+ HÁČI · Chatový tábor Karolinka\, Staré Splavy pod kopcem Borný
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10391-entry-deadline-1-region-je
+DTSTAMP:20261226T055215Z
+DTSTART;TZID=Europe/Prague:20270203T235959
+SUMMARY:Entry deadline 1/1 · JE · OP · ZIMNÍ SKÁLY 14. BC · Louka za 
+ obcí Filipov
+DESCRIPTION:ZIMNÍ SKÁLY 14. BC\nLouka za obcí Filipov\nEvent day: 2027-0
+ 2-07\nEntry deadline 1 of 1 closes 2027-02-03 23:59:59\nhttps://oris.cesky
+ orientak.cz/Zavod?id=10391\n\nORIS map · region JE entry deadline feed. M
+ anage or unsubscribe: https://www.matejkala.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10391
+LOCATION:Louka za obcí Filipov
+GEO:50.81995382321;14.386423340431
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/1 · JE · OP · ZIMNÍ SKÁLY 14. BC · Louka
+  za obcí Filipov
+END:VALARM
+END:VEVENT
+END:VCALENDAR

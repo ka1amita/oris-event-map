@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oris-event-map-10570-event
+DTSTAMP:20261226T055230Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:17. Krátecké kufrování
+LOCATION:Krátká u Sněžného 2\, Dům přírody Žďárských vrchů
+GEO:49.64207;16.09634
+DESCRIPTION:https://oris.ceskyorientak.cz/Zavod?id=10570
+URL:https://oris.ceskyorientak.cz/Zavod?id=10570
+END:VEVENT
+END:VCALENDAR

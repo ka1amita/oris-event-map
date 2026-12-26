@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oris-event-map-10635-event
+DTSTAMP:20261226T055230Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Mistrovství oblasti ve sprintu
+DESCRIPTION:https://oris.ceskyorientak.cz/Zavod?id=10635
+URL:https://oris.ceskyorientak.cz/Zavod?id=10635
+END:VEVENT
+END:VCALENDAR
