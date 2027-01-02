@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//oris-event-map//ORIS map entry deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ORIS NC-NP-AL entry deadlines
+X-WR-CALDESC:ORIS map · level NC-NP-AL entry deadline feed. Manage or unsu
+ bscribe: https://www.matejkala.com/oris-event-map/#calendars
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oris-event-map-10369-entry-deadline-1-level-nc-np-al
+DTSTAMP:20270102T061144Z
+DTSTART;TZID=Europe/Prague:20270103T235959
+SUMMARY:Entry deadline 1/2 · NC-NP-AL · NC · Mistrovství ČR ve sprintu
+  · Běžecký areál Horní Mísečky
+DESCRIPTION:Mistrovství ČR ve sprintu\nBěžecký areál Horní Mísečky
+ \nEvent day: 2027-01-09\nEntry deadline 1 of 2 closes 2027-01-03 23:59:59\
+ nhttps://oris.ceskyorientak.cz/Zavod?id=10369\n\nORIS map · level NC-NP-A
+ L entry deadline feed. Manage or unsubscribe: https://www.matejkala.com/or
+ is-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10369
+LOCATION:Běžecký areál Horní Mísečky
+GEO:50.73254214636;15.572221577168
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/2 · NC-NP-AL · NC · Mistrovství ČR ve spr
+ intu · Běžecký areál Horní Mísečky
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10369-entry-deadline-2-level-nc-np-al
+DTSTAMP:20270102T061144Z
+DTSTART;TZID=Europe/Prague:20270106T235959
+SUMMARY:Entry deadline 2/2 · NC-NP-AL · NC · Mistrovství ČR ve sprintu
+  · Běžecký areál Horní Mísečky
+DESCRIPTION:Mistrovství ČR ve sprintu\nBěžecký areál Horní Mísečky
+ \nEvent day: 2027-01-09\nEntry deadline 2 of 2 closes 2027-01-06 23:59:59\
+ nhttps://oris.ceskyorientak.cz/Zavod?id=10369\n\nORIS map · level NC-NP-A
+ L entry deadline feed. Manage or unsubscribe: https://www.matejkala.com/or
+ is-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10369
+LOCATION:Běžecký areál Horní Mísečky
+GEO:50.73254214636;15.572221577168
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 2/2 · NC-NP-AL · NC · Mistrovství ČR ve spr
+ intu · Běžecký areál Horní Mísečky
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10370-entry-deadline-1-level-nc-np-al
+DTSTAMP:20270102T061144Z
+DTSTART;TZID=Europe/Prague:20270103T235959
+SUMMARY:Entry deadline 1/2 · NC-NP-AL · NC · Mistrovství ČR na krátk
+ é trati · Běžecký areál Horní Mísečky
+DESCRIPTION:Mistrovství ČR na krátké trati\nBěžecký areál Horní M
+ ísečky\nEvent day: 2027-01-10\nEntry deadline 1 of 2 closes 2027-01-03 2
+ 3:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10370\n\nORIS map · level
+  NC-NP-AL entry deadline feed. Manage or unsubscribe: https://www.matejkal
+ a.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10370
+LOCATION:Běžecký areál Horní Mísečky
+GEO:50.732538750998;15.572221577168
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 1/2 · NC-NP-AL · NC · Mistrovství ČR na kr
+ átké trati · Běžecký areál Horní Mísečky
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oris-event-map-10370-entry-deadline-2-level-nc-np-al
+DTSTAMP:20270102T061144Z
+DTSTART;TZID=Europe/Prague:20270106T235959
+SUMMARY:Entry deadline 2/2 · NC-NP-AL · NC · Mistrovství ČR na krátk
+ é trati · Běžecký areál Horní Mísečky
+DESCRIPTION:Mistrovství ČR na krátké trati\nBěžecký areál Horní M
+ ísečky\nEvent day: 2027-01-10\nEntry deadline 2 of 2 closes 2027-01-06 2
+ 3:59:59\nhttps://oris.ceskyorientak.cz/Zavod?id=10370\n\nORIS map · level
+  NC-NP-AL entry deadline feed. Manage or unsubscribe: https://www.matejkal
+ a.com/oris-event-map/#calendars
+URL:https://oris.ceskyorientak.cz/Zavod?id=10370
+LOCATION:Běžecký areál Horní Mísečky
+GEO:50.732538750998;15.572221577168
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Entry deadline 2/2 · NC-NP-AL · NC · Mistrovství ČR na kr
+ átké trati · Běžecký areál Horní Mísečky
+END:VALARM
+END:VEVENT
+END:VCALENDAR
